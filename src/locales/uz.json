@@ -1,0 +1,538 @@
+{
+  "pages": {
+    "footer": {
+      "links": {
+        "terms-and-conditions": "Foydalanish shartlari",
+        "privacy-policy": "Maxfiylik siyosati",
+        "cookies": "Cookie fayllari"
+      }
+    },
+    "login": {
+      "title": "Kirish",
+      "description": "Davom etish uchun hisobingizga kiring",
+      "email": "Email",
+      "password": "Parol",
+      "login": "Kirish",
+      "login-button": "Kirish",
+      "login-button-loading": "Tizimga kirish...",
+      "forgot-password": "Parolni unutdingizmi",
+      "signup": "Ro'yxatdan o'tish"
+    },
+    "invoice": {
+      "title": "HISOBOT",
+      "not-found": "Buyurtma topilmadi",
+      "business-name": "Sizning ismingiz",
+      "business-address": "Sizning manzilingiz",
+      "business-phone": "Sizning telefon raqamingiz",
+      "bill-to": "Sizning raqamingiz:",
+      "customer-name": "Mijozning ismi",
+      "customer-address": "Mijozning manzili",
+      "customer-phone": "Mijozning telefon raqami",
+      "details": "Hisobot ma'lumotlari:",
+      "number": "Hisobot raqami",
+      "date": "Hisobot sanasi",
+      "status": "Holat",
+      "item": "Mahsulot",
+      "quantity": "Soni",
+      "price": "Birlik narxi",
+      "amount": "Summa",
+      "total": "JAMI",
+      "discount": "CHEGIRMA",
+      "print": "Chiqarish"
+    }
+  },
+  "components": {
+    "sidebar": {
+      "home": "Bosh sahifa",
+      "products": "Mahsulotlar",
+      "orders": "Buyurtmalar",
+      "categories": "Kategoriyalar",
+      "users": "Foydalanuvchilar",
+      "profile": "Profil"
+    },
+    "admin-ui": {
+      "users": {
+        "users-toolbar": {
+          "search": "Foydalanuvchilarni qidirish",
+          "add-user": "Foydalanuvchi qo'shish"
+        },
+        "users-dialog": {
+          "title": "Foydalanuvchi qo'shish",
+          "description": "Tizimga yangi foydalanuvchi qo'shing",
+          "name-placeholder": "Ism",
+          "email-placeholder": "Email",
+          "phone-placeholder": "Telefon",
+          "password-placeholder": "Parol",
+          "role-placeholder": "Rol",
+          "add-user": "Foydalanuvchi qo'shish",
+          "edit-user": "Foydalanuvchini tahrirlash",
+          "delete-user": "Foydalanuvchini o'chirish",
+          "cancel": "Bekor qilish",
+          "update": "Yangilash",
+          "create": "Yaratish",
+          "role-user": "Foydalanuvchi",
+          "role-admin": "Administrator",
+          "updating": "Yangilanmoqda...",
+          "creating": "Yaratilmoqda..."
+        },
+        "users-list": {
+          "table-header": {
+            "id": "ID",
+            "name": "Ism",
+            "email": "Email",
+            "role": "Rol",
+            "created": "Yaratilgan",
+            "actions": "Amallar"
+          },
+          "messages": {
+            "no-users": "Foydalanuvchilar topilmadi",
+            "try-adjusting-filters": "Qidirish uchun filtrlarni o'zgartiring.",
+            "delete-user": "Bu foydalanuvchini o'chirishni xohlaysizmi?",
+            "delete-user-title": "Foydalanuvchini o'chirish",
+            "delete-user-action": "O'chirish",
+            "delete-user-cancel": "Bekor qilish",
+            "delete-user-success": "Foydalanuvchi muvaffaqiyatli o'chirildi",
+            "update-user-success": "Foydalanuvchi muvaffaqiyatli yangilandi",
+            "create-user-success": "Foydalanuvchi muvaffaqiyatli yaratildi",
+            "update-user-error": "Foydalanuvchini yangilashda xatolik yuz berdi",
+            "create-user-error": "Foydalanuvchi yaratishda xatolik yuz berdi"
+          }
+        }
+      },
+      "profile": {
+        "profile-toolbar": {
+          "title": "Profil",
+          "edit-profile": "Profildi tahrirlash"
+        },
+        "profile-information": {
+          "title": "Shaxsiy ma'lumotlar",
+          "full-name": "To'liq ism",
+          "email": "Email",
+          "phone": "Telefon",
+          "role": "Rol",
+          "no-profile": "Profil topilmadi",
+          "try-later": "Iltimos, keyinroq qayta urinib ko'ring"
+        },
+        "updated-password": {
+          "title": "Parolni yangilash",
+          "current-password": "Joriy parol",
+          "current-password-placeholder": "Joriy parolni kiriting",
+          "new-password": "Yangi parol",
+          "new-password-placeholder": "Yangi parolni kiriting",
+          "confirm-password": "Parolni tasdiqlang",
+          "confirm-password-placeholder": "Yangi parolni tasdiqlang",
+          "update-password": "Parolni yangilash",
+          "updating": "Yangilanmoqda..."
+        },
+        "profile-dialog": {
+          "title": "Profildi tahrirlash",
+          "description": "Profil ma'lumotlarini tahrirlash",
+          "full-name": "To'liq ism",
+          "full-name-placeholder": "To'liq ismingizni kiriting",
+          "email": "Email",
+          "email-placeholder": "Email manzilingizni kiriting",
+          "phone": "Telefon",
+          "phone-placeholder": "Telefon raqamingizni kiriting",
+          "update-profile": "Profildi yangilash",
+          "updating": "Yangilanmoqda...",
+          "cancel": "Bekor qilish"
+        },
+        "messages": {
+          "update-password-success": "Parol muvaffaqiyatli yangilandi",
+          "update-password-error": "Parolni yangilashda xatolik yuz berdi",
+          "update-profile-success": "Profil muvaffaqiyatli yangilandi",
+          "update-profile-error": "Profildi yangilashda xatolik yuz berdi",
+          "user-not-found": "Foydalanuvchi topilmadi",
+          "passwords-not-match": "Parollar mos kelmadi"
+        }
+      },
+      "categories": {
+        "categories-toolbar": {
+          "search": "Kategoriyalarni qidirish",
+          "add-category": "Kategoriya qo'shish"
+        },
+        "categories-dialog": {
+          "title": "Kategoriya qo'shish",
+          "description": "Tizimga yangi kategoriya qo'shing",
+          "name-placeholder": "Nomi",
+          "add-category": "Kategoriya qo'shish",
+          "edit-category": "Kategoriyani tahrirlash",
+          "delete-category": "Kategoriyani o'chirish",
+          "cancel": "Bekor qilish",
+          "update": "Yangilash",
+          "create": "Yaratish",
+          "updating": "Yangilanmoqda...",
+          "creating": "Yaratilmoqda..."
+        },
+        "categories-list": {
+          "table-header": {
+            "id": "ID",
+            "name": "Nomi",
+            "created": "Yaratilgan",
+            "updated": "Yangilangan",
+            "actions": "Amallar"
+          },
+          "messages": {
+            "no-categories": "Kategoriyalar topilmadi",
+            "try-adjusting-filters": "Qidirish uchun filtrlarni o'zgartiring.",
+            "delete-category": "Bu kategoriyani o'chirishni xohlaysizmi?",
+            "delete-category-title": "Kategoriyani o'chirish",
+            "delete-category-action": "O'chirish",
+            "delete-category-cancel": "Bekor qilish",
+            "delete-category-success": "Kategoriya muvaffaqiyatli o'chirildi",
+            "update-category-success": "Kategoriya muvaffaqiyatli yangilandi",
+            "create-category-success": "Kategoriya muvaffaqiyatli yaratildi",
+            "update-category-error": "Kategoriyani yangilashda xatolik yuz berdi",
+            "create-category-error": "Kategoriya yaratishda xatolik yuz berdi"
+          }
+        }
+      },
+      "products": {
+        "products-toolbar": {
+          "search": "Mahsulotlarni qidirish",
+          "add-product": "Mahsulot qo'shish"
+        },
+        "products-dialog": {
+          "add-title": "Mahsulot qo'shish",
+          "edit-title": "Mahsulotni tahrirlash",
+          "description": "Mahsulot ma'lumotlarini to'ldiring",
+          "image-label": "Rasm",
+          "image-placeholder": "Rasm tanlang",
+          "image-current-image": "Joriy rasm",
+          "image-browse-files": "Fayl tanlang",
+          "image-max-size-description": "Rasm 1MB dan kichik bo'lishi kerak",
+
+          "name-label": "Nomi",
+          "name-placeholder": "Nomi",
+
+          "description-label": "Tavsif",
+          "description-placeholder": "Tavsif",
+
+          "price-label": "Narxi",
+          "price-placeholder": "Narxi",
+
+          "stock-label": "Soni",
+          "stock-placeholder": "Soni",
+
+          "category-label": "Kategoriya",
+          "category-placeholder": "Kategoriya",
+
+          "brand-label": "Brend",
+          "brand-placeholder": "Brend",
+
+          "update": "Yangilash",
+          "create": "Yaratish",
+          "cancel": "Bekor qilish",
+          "updating": "Yangilanmoqda...",
+          "creating": "Yaratilmoqda..."
+        },
+        "products-card": {
+          "summary": {
+            "title": "Xulosa",
+            "brand": "Brend",
+            "description": "Tavsif"
+          },
+          "sales": "Sotuvlar",
+          "remaining-products": "Qolgan mahsulotlar"
+        },
+        "messages": {
+          "no-products": "Mahsulotlar topilmadi",
+          "try-adjusting-filters": "Qidirish uchun filtrlarni o'zgartiring.",
+          "delete-product": "Bu mahsulotni o'chirishni xohlaysizmi?",
+          "delete-product-title": "Mahsulotni o'chirish",
+          "delete-product-action": "O'chirish",
+          "delete-product-cancel": "Bekor qilish",
+          "delete-product-success": "Mahsulot muvaffaqiyatli o'chirildi",
+          "update-product-success": "Mahsulot muvaffaqiyatli yangilandi",
+          "create-product-success": "Mahsulot muvaffaqiyatli yaratildi",
+          "update-product-error": "Mahsulotni yangilashda xatolik yuz berdi",
+          "create-product-error": "Mahsulot yaratishda xatolik yuz berdi",
+          "missing-fields": "Maydonlar to'liq to'ldirilmagan yoki noto'g'ri",
+          "image-required": "Rasm talab qilinadi",
+          "error": "Xatolik yuz berdi"
+        }
+      },
+      "orders": {
+        "orders-toolbar": {
+          "search": "Buyurtmalarni qidirish",
+          "add-order": "Buyurtma qo'shish"
+        },
+        "orders-list": {
+          "table-header": {
+            "id": "ID",
+            "total": "Jami",
+            "status": "Holati",
+            "items": "Mahsulotlar",
+            "created": "Yaratilgan",
+            "actions": "Amallar"
+          },
+          "messages": {
+            "no-orders": "Buyurtmalar topilmadi",
+            "try-adjusting-filters": "Qidirish uchun filtrlarni o'zgartiring."
+          }
+        },
+        "orders-dialog": {
+          "add-title": "Buyurtma qo'shish",
+          "edit-title": "Buyurtmani tahrirlash",
+          "add-desc": "Yangi buyurtma yaratish uchun mahsulotlar qo'shing",
+          "edit-desc": "Buyurtma ma'lumotlarini o'zgartiring",
+          "products": "Mahsulotlar",
+          "items": "Mahsulotlar",
+          "search-placeholder": "Mahsulotlarni qidirish...",
+          "discount-label": "Chegirma miqdori",
+          "discount-placeholder": "Chegirma miqdorini kiriting",
+          "apply-discount": "Chegirmani qo'llash",
+          "discount-applied": "{{discount}} chegirma qo'llandi",
+          "subtotal": "Oraliq summa",
+          "discount": "Chegirma",
+          "total": "Jami",
+          "cancel": "Bekor qilish",
+          "create": "Buyurtma yaratish",
+          "update": "Buyurtmani yangilash",
+          "saving": "Saqlanmoqda...",
+          "order-items": "Buyurtma mahsulotlari",
+          "order-card": {
+            "no-stock-left": "Omborida yo'q",
+            "low-stock": "Oz qoldi",
+            "in-stock": "Omborida bor",
+            "total": "Jami"
+          },
+          "product-item": {
+            "no-stock-left": "Omborida yo'q",
+            "low-stock": "Oz qoldi",
+            "in-stock": "Omborida bor"
+          },
+          "updating": "Yangilanmoqda...",
+          "creating": "Yaratilmoqda..."
+        },
+        "messages": {
+          "no-items": "Iltimos, buyurtmaga kamida bitta mahsulot qo'shing",
+          "update-order-success": "Buyurtma muvaffaqiyatli yangilandi",
+          "create-order-success": "Buyurtma muvaffaqiyatli yaratildi",
+          "save-failed": "Buyurtmani saqlashda xatolik yuz berdi",
+          "delete-order": "Buyurtmani o'chirishni xohlaysizmi?",
+          "delete-order-title": "Buyurtmani o'chirish",
+          "delete-order-action": "O'chirish",
+          "delete-order-cancel": "Bekor qilish",
+          "delete-order-success": "Buyurtma muvaffaqiyatli o'chirildi",
+          "delete-order-error": "Buyurtmani o'chirishda xatolik yuz berdi",
+          "update-order-status-success": "Buyurtma holati muvaffaqiyatli yangilandi",
+          "update-order-status-error": "Buyurtma holatini yangilashda xatolik yuz berdi"
+        }
+      }
+    },
+    "client-ui": {
+      "product-list": {
+        "no-products": "Mahsulotlar topilmadi",
+        "search": "Mahsulotlarni qidirish"
+      },
+      "summary": {
+        "title": "Xulosa",
+        "empty-cart": "Sizning savatchangiz bo'sh",
+        "discount-amount": "Chegirma miqdori",
+        "apply-discount": "Chegirmani qo'llash",
+        "discount-applied": "Chegirma {{discount}} qo'llandi",
+        "subtotal": "Oraliq summa",
+        "discount": "Chegirma",
+        "total": "Jami",
+        "create-order": "Buyurtma yaratish",
+        "creating-order": "Buyurtma yaratilmoqda..."
+      }
+    },
+    "dashboard": {
+      "title": "Boshqaruv paneli",
+      "previous-month": "O'tgan oy",
+      "next-month": "Keyingi oy",
+      "card": {
+        "orders": "Buyurtmalar",
+        "revenue": "Tushum",
+        "products": "Mahsulotlar",
+        "stock-status": "Ombor holati"
+      },
+      "content": {
+        "completed-orders": "Bajarilgan buyurtmalar",
+        "cancelled-orders": "Bekor qilingan buyurtmalar",
+        "pending-orders": "Kutilayotgan buyurtmalar",
+        "processing-orders": "Jarayondagi buyurtmalar",
+        "total-products": "Jami mahsulotlar",
+        "products-in-store": "Do'kondagi mahsulotlar",
+        "sold-products": "Sotilgan mahsulotlar",
+        "sold-products-gross-value": "Sotilgan mahsulotlarning umumiy qiymati",
+        "store-value": "Do'kon qiymati",
+        "revenue-in-stock": "Om bordagi tushum",
+        "total-discount": "Jami chegirma",
+        "out-of-stock": "Tugagan",
+        "out-of-stock-items": "Tugagan mahsulotlar",
+        "no-out-of-stock": "Tugagan mahsulotlar yo'q",
+        "no-category": "Kategoriya yo'q"
+      },
+      "chart": {
+        "title": "Tushum",
+        "description": "Tushum grafikasi",
+        "descriptionShort": "Tushum grafikasi",
+        "placeholder": "Ma'lumotlar mavjud emas",
+        "revenue": "Tushum",
+        "orders": "Buyurtmalar",
+        "timeRange": {
+          "3months": "3 oy",
+          "30days": "30 kun",
+          "7days": "7 kun"
+        }
+      },
+      "errors": {
+        "fetch": "Ma'lumotlarni yuklashda xatolik yuz berdi"
+      }
+    }
+  },
+  "messages": {
+    "error": {
+      "out-of-stock": "Bu mahsulot omborida yo'q",
+      "low-stock": "Omborida faqat {{count}} dona qoldi",
+      "in-stock": "Omborida {{count}} dona mavjud"
+    }
+  },
+  "privacy-policy": {
+    "title": "Maxfiylik siyosati",
+    "sections": {
+      "introduction": {
+        "title": "Kirish",
+        "content": "Bu Maxfiylik siyosati bizning veb-saytimiz va xizmatlarimizdan foydalanganingizda shaxsiy ma'lumotlaringizni qanday to'plash, ishlatish va boshqarishni tavsiflaydi. Biz sizning maxfiyligingizni himoya qilish va saytimizda ijobiy tajriba o'tkazishga intilamiz."
+      },
+      "information": {
+        "title": "Biz to'playdigan ma'lumotlar",
+        "subtitle": "Biz siz to'g'ridan-to'g'ri taqdim etgan ma'lumotlarni to'playmiz, jumladan:",
+        "items": {
+          "name": "Ism va aloqa ma'lumotlari",
+          "credentials": "Hisob ma'lumotlari",
+          "payment": "To'lov ma'lumotlari",
+          "preferences": "Aloqa sozlamalari"
+        }
+      },
+      "usage": {
+        "title": "Ma'lumotlaringizni qanday ishlatamiz",
+        "subtitle": "Biz to'plangan ma'lumotlarni quyidagi maqsadlarda ishlatamiz:",
+        "items": {
+          "services": "Xizmatlarimizni ta'minlash va saqlash",
+          "transactions": "Tranzaktsiyalaringizni bajarish",
+          "notices": "Texnik xabarnomalar va qo'llab-quvvatlash xabarlarini yuborish",
+          "communication": "Mahsulotlar, xizmatlar va tadbirlar haqida siz bilan aloqa qilish",
+          "improvement": "Veb-saytimiz va xizmatlarimizni yaxshilash"
+        }
+      },
+      "security": {
+        "title": "Ma'lumotlar xavfsizligi",
+        "content": "Biz sizning shaxsiy ma'lumotlaringizni ruxsatsiz kirish, o'zgartirish, oshkor qilish yoki yo'q qilishdan himoya qilish uchun tegishli texnik va tashkiliy choralarni qo'llaymiz."
+      },
+      "rights": {
+        "title": "Sizning huquqlaringiz",
+        "subtitle": "Siz quyidagi huquqlarga egasiz:",
+        "items": {
+          "access": "Shaxsiy ma'lumotlaringizga kirish",
+          "correct": "Noto'g'ri ma'lumotlarni tuzatish",
+          "delete": "Ma'lumotlaringizni o'chirishni so'rash",
+          "object": "Ma'lumotlaringizni qayta ishlashga e'tiroz bildirish",
+          "portability": "Ma'lumotlarni ko'chirish huquqi"
+        }
+      }
+    }
+  },
+  "cookies": {
+    "title": "Kukilar siyosati",
+    "sections": {
+      "what": {
+        "title": "Kukilar nima?",
+        "content": "Kukilar - bu siz bizning veb-saytimizga tashrif buyurganingizda kompyuteringiz yoki mobil qurilmangizga joylashtiriladigan kichik matn fayllari. Ular veb-saytlarni yanada samarali ishlashini ta'minlash va veb-sayt egalariga foydali ma'lumot berish uchun keng qo'llaniladi."
+      },
+      "types": {
+        "title": "Biz qo'llaydigan kukilar turlari",
+        "subtitle": "Biz turli maqsadlar uchun turli xil kukilardan foydalanamiz:",
+        "items": {
+          "essential": "Muhim kukilar: Veb-saytning to'g'ri ishlashi uchun zarur",
+          "functional": "Funksional kukilar: Sizning sozlamalaringiz va tanlovlaringizni eslab qolish uchun",
+          "analytics": "Analitik kukilar: Tashrif buyuruvchilar veb-saytimizdan qanday foydalanishini tushunishga yordam beradi",
+          "marketing": "Marketing kukilari: Tegishli reklamalarni ko'rsatish uchun ishlatiladi"
+        }
+      },
+      "usage": {
+        "title": "Kukilardan qanday foydalanamiz",
+        "subtitle": "Biz kukilarni quyidagi maqsadlarda ishlatamiz:",
+        "items": {
+          "authentication": "Autentifikatsiya: Sizning tizimga kirishingizni va xavfsizligingizni ta'minlash uchun",
+          "preferences": "Sozlamalar: Sizning sozlamalaringiz va tanlovlaringizni eslab qolish uchun",
+          "security": "Xavfsizlik: Hisobingizni himoya qilish va firibgarlikni oldini olish uchun",
+          "analytics": "Analitika: Tashrif buyuruvchilar saytimiz bilan qanday o'zaro ta'sir qilishini tushunish uchun"
+        }
+      },
+      "management": {
+        "title": "Kukilarni boshqarish",
+        "content": "Siz bizning veb-saytimizda ishlatiladigan kukilarni boshqarishingiz mumkin. Mana ularni qanday boshqarish mumkin:",
+        "browser": {
+          "title": "Brauzer sozlamalari",
+          "content": "Ko'pgina veb-brauzerlar kukilarni sozlamalar orqali boshqarishga imkon beradi. Siz brauzeringizni kukilarni rad etish yoki ma'lum kukilarni o'chirish uchun sozlashingiz mumkin. Biroq, agar siz kukilarni bloklash yoki o'chirishni tanlasangiz, veb-saytimizning ba'zi funksiyalari to'g'ri ishlamasligi mumkin."
+        },
+        "third-party": {
+          "title": "Uchinchi tomon kukilari",
+          "content": "Ba'zi kukilar bizning sahifalarimizda paydo bo'ladigan uchinchi tomon xizmatlari tomonidan joylashtiriladi. Biz bu kukilarning ishlatilishini nazorat qila olmaymiz va ularga kirish imkoniyatiga egamiz, chunki kukilarga faqat ularni dastlab o'rnatgan tomon kirishi mumkin."
+        }
+      }
+    }
+  },
+  "terms": {
+    "title": "Shartlar va shartlar",
+    "sections": {
+      "agreement": {
+        "title": "1. Shartlarga rozilik",
+        "content": "Ushbu veb-saytdan foydalanish orqali siz ushbu shartnomaning shartlari va qoidalariga rioya qilishni qabul qilasiz va ularga bo'ysunasiz."
+      },
+      "license": {
+        "title": "2. Foydalanish litsenziyasi",
+        "content": "Ruxsat bizning veb-saytimizdagi materiallarga (ma'lumot yoki dasturiy ta'minot) shaxsiy, tijoriy bo'lmagan vaqtinchalik ko'rish uchun beriladi.",
+        "subtitle": "Bu litsenziya berish, mulk huquqini o'tkazish emas, va ushbu litsenziya bo'yicha siz quyidagilarni qila olmaysiz:",
+        "items": {
+          "modify": "Materiallarni o'zgartirish yoki nusxa ko'chirish",
+          "commercial": "Materiallarni tijoriy maqsadlarda ishlatish",
+          "reverse": "Veb-saytda joylashgan har qanday dasturiy ta'minotni dekompilyatsiya qilish yoki teskari muhandislik qilishga harakat qilish",
+          "copyright": "Materiallardan mualliflik huquqi yoki boshqa mulk belgilarini olib tashlash"
+        }
+      },
+      "account": {
+        "title": "3. Foydalanuvchi hisobi",
+        "content": "Agar siz veb-saytda hisob yaratasiz, siz o'z hisobingizning xavfsizligini ta'minlash uchun mas'ulsiz va ushbu hisob ostida sodir bo'ladigan barcha harakatlar uchun to'liq javobgarsiz.",
+        "items": {
+          "security": "Hisobingiz va parolingizning xavfsizligini ta'minlash",
+          "accuracy": "Hisob yaratishda aniq va to'liq ma'lumot berish",
+          "notify": "Hisobingizning ruxsatsiz ishlatilishi haqida bizni darhol xabardor qilish"
+        }
+      },
+      "disclaimer": {
+        "title": "4. Mas'uliyatdan voz kechish",
+        "content": "Bizning veb-saytimizdagi materiallar 'boricha' asosida taqdim etiladi. Biz hech qanday kafolat bermaymiz, ochiq yoki nazarda tutilgan, va shu orqali barcha boshqa kafolatlardan voz kechamiz, shu jumladan, cheklovsiz, nazarda tutilgan kafolatlar yoki savdo qobiliyati, ma'lum bir maqsad uchun moslik yoki intellektual mulk huquqini buzmaslik shartlari."
+      },
+      "limitations": {
+        "title": "5. Cheklovlar",
+        "content": "Hech qanday holatda biz yoki bizning yetkazib beruvchilarimiz veb-saytimizdagi materiallardan foydalanish yoki foydalana olmaslik natijasida yuzaga keladigan har qanday zarar uchun (shu jumladan, cheklovsiz, ma'lumot yoki foydani yo'qotish uchun zarar, yoki biznesning to'xtab qolishi tufayli) javobgar emas."
+      },
+      "revisions": {
+        "title": "6. Qayta ko'rib chiqish va xatolar",
+        "content": "Bizning veb-saytimizda paydo bo'ladigan materiallar texnik, tipografik yoki fotografik xatolarni o'z ichiga olishi mumkin. Biz veb-saytimizdagi har qanday materiallar aniq, to'liq yoki zamonaviy ekanligini kafolatlamaymiz."
+      },
+      "links": {
+        "title": "7. Havolalar",
+        "content": "Biz veb-saytimizga bog'langan barcha saytlarni ko'rib chiqmaganmiz va bunday bog'langan saytning mazmuni uchun javobgar emasmiz. Har qanday havolani kiritish bizning saytni ma'qullashimizni anglatmaydi."
+      },
+      "modifications": {
+        "title": "8. O'zgartirishlar",
+        "content": "Biz veb-saytimiz uchun ushbu xizmat shartlarini oldindan ogohlantirmasdan istalgan vaqtda qayta ko'rib chiqishimiz mumkin. Ushbu veb-saytdan foydalanish orqali siz ushbu xizmat shartlarining o'sha paytdagi versiyasiga bo'ysunishni qabul qilasiz."
+      },
+      "law": {
+        "title": "9. Qo'llaniladigan qonun",
+        "content": "Ushbu shartlar va qoidalar qonunlar bilan tartibga solingan va talqin qilingan va siz o'sha joydagi sudlarning eksklyuziv yurisdiktsiyasiga qayta tiklanmasdan bo'ysunasiz."
+      }
+    }
+  },
+  "not-found": {
+    "title": "404",
+    "description": "Oops! Sahifa topilmadi.",
+    "button": "Bosh sahifaga qaytish"
+  }
+}
